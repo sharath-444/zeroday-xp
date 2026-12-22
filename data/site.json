@@ -1,0 +1,68 @@
+{
+ "settings": {
+  "displayName": "D V Sharath Chandra",
+  "nickname": "Sharath",
+  "role": "Cybersecurity Enthusiast · Aspiring Network Engineer · DevOps",
+  "location": "Tumakuru, Karnataka, India - 572106",
+  "about": "Aspiring DevOps and Networking enthusiast pursuing a B.E. in Artificial Intelligence & Data Science at Shridevi Institute of Engineering and Technology, Tumkur (2023–2027, CGPA: 8.0). Hands-on experience building CI/CD pipelines with Docker, Jenkins, and Kubernetes, configuring VLANs and routing protocols (Static Routing, OSPF), and securing remote access with SSH and RSA keys.",
+  "contactEmail": "Sharath9143@gmail.com",
+  "phone": "+91 8088348822 | +91 8660535418",
+  "github": "https://github.com/Sharath-444",
+  "linkedin": "https://linkedin.com/in/Sharathchandra07",
+  "instagram": "https://instagram.com/_sharath._.07",
+  "resumePdfUrl": "",
+  "spotifyPlaylist": "",
+  "featured": "cicd-pipeline"
+ },
+ "projects": [
+  {
+   "id": "cicd-pipeline",
+   "title": "CI/CD Pipeline for a Full-Stack Web App",
+   "category": "DevOps",
+   "year": "Completed",
+   "tags": ["Docker", "Jenkins", "Kubernetes"],
+   "description": "Automated a complete DevOps pipeline from code integration to deployment and monitoring — faster, more reliable, scalable delivery with real-time visibility and alerts.",
+   "bullets": [
+    "Implemented a complete DevOps pipeline for a full-stack web application, automating the process from code integration to deployment and monitoring.",
+    "Ensured faster, more reliable, and scalable software delivery with real-time system visibility and alerts."
+   ],
+   "url": "",
+   "type": "page",
+   "cover": "/data/covers/cicd-pipeline.jpeg",
+   "visible": true
+  },
+  {
+   "id": "drone-fire-detection",
+   "title": "Drone-Based Forest Fire Detection",
+   "category": "DevOps",
+   "year": "Completed",
+   "tags": ["Aerial Surveillance", "Thermal Sensing", "Infrared"],
+   "description": "Aerial surveillance with thermal and infrared sensors for rapid fire detection, streaming real-time data and GPS coordinates to command centers for faster response coordination.",
+   "bullets": [
+    "Used aerial surveillance with high-resolution, thermal, and infrared sensors to detect fires quickly and monitor their spread.",
+    "Delivered real-time data and GPS coordinates to command centers, enabling rapid, informed decisions and improved coordination with ground response teams."
+   ],
+   "url": "",
+   "type": "page",
+   "cover": "/data/covers/drone-fire-detection.jpeg",
+   "visible": true
+  },
+  {
+   "id": "secure-ssh",
+   "title": "Secure Remote Network Access (SSH)",
+   "category": "Networking & Security",
+   "year": "Completed",
+   "tags": ["Networking", "SSH", "RSA"],
+   "description": "Configured routers and switches for secure remote management, generated RSA keys for encrypted login, and compared Telnet vs SSH for remote access security.",
+   "bullets": [
+    "Configured routers and switches for secure remote management using SSH.",
+    "Generated RSA keys and domain configuration for encrypted login.",
+    "Compared Telnet and SSH implementations for remote access security."
+   ],
+   "url": "",
+   "type": "page",
+   "cover": "/data/covers/secure-ssh.jpeg",
+   "visible": true
+  }
+ ]
+}

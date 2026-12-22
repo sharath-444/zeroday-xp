@@ -1,0 +1,164 @@
+/* Interactive Terminal app (apps-owned). Scoped under .app-terminal */
+.app-terminal {
+  display: flex;
+  flex-direction: column;
+  background: #0c0f0e;
+  color: #d8f8e1;
+  font-family: "Cascadia Mono", Consolas, "Courier New", monospace;
+  font-size: 13px;
+  line-height: 1.48;
+  position: relative;
+  overflow: hidden;
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.app-terminal .tm-screen {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 12px 14px 16px;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(36, 94, 220, 0.08), transparent 65%),
+    repeating-linear-gradient(
+      to bottom,
+      rgba(255, 255, 255, 0) 0px,
+      rgba(255, 255, 255, 0) 2px,
+      rgba(0, 0, 0, 0.16) 3px
+    ),
+    #0a0e0c;
+  cursor: text;
+}
+
+.app-terminal .tm-out {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  word-break: break-word;
+}
+
+.app-terminal .tm-line {
+  white-space: pre-wrap;
+  margin: 0;
+}
+
+.app-terminal .tm-green  { color: #3cff7d; }
+.app-terminal .tm-cyan   { color: #5ce1e6; }
+.app-terminal .tm-amber  { color: #ffd166; }
+.app-terminal .tm-red    { color: #ff6b6b; }
+.app-terminal .tm-blue   { color: #6ea8ff; }
+.app-terminal .tm-dim    { color: #6e8777; }
+.app-terminal .tm-white  { color: #eefaf1; }
+.app-terminal .tm-bold   { font-weight: 700; }
+
+.app-terminal .tm-prompt-row {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  margin-top: 4px;
+}
+
+.app-terminal .tm-prompt {
+  color: #3cff7d;
+  font-weight: 700;
+  white-space: pre;
+  flex: none;
+}
+
+.app-terminal .tm-input {
+  flex: 1;
+  min-width: 60px;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  color: #eefaf1;
+  font: inherit;
+  padding: 0;
+  margin: 0;
+  caret-color: #3cff7d;
+}
+
+.app-terminal .tm-bar {
+  flex: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  background: #141a17;
+  border-top: 1px solid #24332a;
+}
+
+.app-terminal .tm-bar-label {
+  font-size: 11px;
+  color: #6e8777;
+  margin-right: 3px;
+}
+
+.app-terminal .tm-chip {
+  font: 11px/1 "Cascadia Mono", Consolas, monospace;
+  color: #9cefb8;
+  background: #19241e;
+  border: 1px solid #2e4a39;
+  border-radius: 3px;
+  padding: 4px 8px;
+  cursor: pointer;
+  transition: background 0.12s, border-color 0.12s, color 0.12s;
+}
+
+.app-terminal .tm-chip:hover {
+  background: #23382c;
+  border-color: #3cff7d;
+  color: #fff;
+}
+
+.app-terminal .tm-matrix {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+  z-index: 5;
+  background: #000;
+  cursor: pointer;
+}
+
+.app-terminal.tm-in-matrix .tm-matrix {
+  display: block;
+}
+
+.app-terminal .tm-matrix-hint {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 6;
+  display: none;
+  padding: 4px 10px;
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.78);
+  border: 1px solid #2e7d4a;
+  color: #6dff9b;
+  font-size: 11px;
+  pointer-events: none;
+}
+
+.app-terminal.tm-in-matrix .tm-matrix-hint {
+  display: block;
+}
+
+.app-terminal .tm-link {
+  color: #5ce1e6;
+  text-decoration: underline;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+}
+
+.app-terminal .tm-link:hover {
+  color: #ffd166;
+}
