@@ -2,7 +2,7 @@
 
 A portfolio you walk into. The page opens on a 3D bedroom at dusk; click the old computer and the camera pushes in until the CRT fills the view, where a Windows-XP-style desktop (built in three.js) holds the résumé, projects, interactive terminal, music, games, and a guestbook.
 
-**Live:** https://zeroday-xp.vercel.app/ · **Desktop only:** https://zeroday-xp.vercel.app/?desktop
+**Live:** https://zeroday-xp.vercel.app/room · **Desktop only:** https://zeroday-xp.vercel.app/
 
 Portfolio of **D V Sharath Chandra** (Cybersecurity Enthusiast · Aspiring Network Engineer · DevOps).
 
