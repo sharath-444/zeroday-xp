@@ -3,6 +3,16 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
+    {
+      "source": "/",
+      "missing": [
+        { "type": "query", "key": "desktop" },
+        { "type": "query", "key": "open" },
+        { "type": "query", "key": "room" },
+        { "type": "query", "key": "shot" }
+      ],
+      "destination": "/room/index.html"
+    },
     { "source": "/admin", "destination": "/admin/index.html" },
     { "source": "/hi/:slug", "destination": "/room" }
   ],
