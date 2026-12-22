@@ -4,7 +4,7 @@ A portfolio you walk into. The page opens on a 3D bedroom at dusk; click the old
 
 **Live:** https://zeroday-xp.vercel.app/room · **Desktop only:** https://zeroday-xp.vercel.app/
 
-Portfolio of **D V Sharath Chandra** (Cybersecurity Enthusiast · Aspiring Network Engineer · DevOps).
+
 
 ## What is in it
 
