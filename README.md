@@ -32,19 +32,21 @@ To avoid thin seams during camera motion, the push-in transition plays a pre-ren
 ## Layout
 
 ```text
-index.html, main.js, world.js, shell.js, wm.js   XP desktop (three.js r187, plain ES modules, no bundler)
-apps/          one module per window: terminal, resume, projects, browser, about, contact, music, games, guestbook ...
-room/          3D room page: room.js, renders, mesh, push-in videos, custom wall posters (room/art/)
-data/          site.json, profile photo, project covers, playlist snapshot
-lib/           structured résumé data, icons, sound, boot, site loader
-api/           Vercel serverless functions (site data, contact, Spotify, links, guestbook, visits, admin)
-admin/         admin dashboard
-dev/           local dev server (server.mjs)
+site/            the website (static files + Vercel serverless functions)
+  index.html, main.js, world.js, shell.js, wm.js   XP desktop (three.js r187, plain ES modules, no bundler)
+  apps/          one module per window: terminal, resume, projects, browser, about, contact, music, games, guestbook ...
+  room/          3D room page: room.js, renders, mesh, push-in videos, custom wall posters (room/art/)
+  data/          site.json, profile photo, project covers, playlist snapshot
+  lib/           structured résumé data, icons, sound, boot, site loader
+  api/           Vercel serverless functions (site data, contact, Spotify, links, guestbook, visits, admin)
+  admin/         admin dashboard
+  dev/           local dev server (server.mjs)
 ```
 
 ## Run it locally
 
 ```bash
+cd site
 node dev/server.mjs        # http://127.0.0.1:7500  (3D room at / and /room, admin at /admin)
 ```
 
@@ -55,7 +57,7 @@ No install step is required for the front end. Useful query flags:
 
 ## Hosting
 
-Configured for Vercel (`vercel.json`): static files plus serverless functions in `api/`. Environment variables for full backend features:
+Configured for Vercel (`site/vercel.json`): set **Root Directory** to `site` in Vercel project settings. Static files plus serverless functions live in `site/api/`. Environment variables for full backend features:
 - Required for admin/persistence: `ADMIN_PASSWORD`, `SESSION_SECRET`, `BLOB_READ_WRITE_TOKEN`
 - Optional: `RESEND_API_KEY`, `CONTACT_TO`, `CONTACT_FROM`, `SPOTIFY_CLIENT_ID`, `SPOTIFY_CLIENT_SECRET`
 
